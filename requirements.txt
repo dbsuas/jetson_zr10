@@ -1,0 +1,18 @@
+# Dependency inventory (not a universal install recipe).
+# !!! JETSON WARNING: DO NOT blindly run `pip install -r requirements.txt` !!!
+# Keep NVIDIA/JetPack-compatible PyTorch and the OpenCV build with GStreamer.
+# `ultralytics` depends on packages that can replace those builds.
+# Review and install missing dependencies individually for your JetPack version.
+# Runtime: Python 3, ultralytics, NumPy, PyYAML, NVIDIA CUDA PyTorch,
+#          GStreamer-enabled OpenCV. Pymavlink only if MK32 is enabled.
+# This list describes top-level PyPI package names, not guaranteed compatible versions.
+numpy
+PyYAML
+ultralytics
+pymavlink
+# Intentionally NOT listed as generic pip installs: torch, opencv-python.
+
+# Optional when GARMENT_MODEL_FILE starts with "hf:" (enabled in settings by default):
+# transformers >=4.40,<5
+# safetensors
+# DO NOT automatically replace the JetPack-provided PyTorch/OpenCV.

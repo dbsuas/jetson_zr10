@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated images, JSON, test output
+suas_output/
+mannequin_check/
+runs/
+
+# Large/local training and mission assets
+*.pt
+*.engine
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+
+# Local credentials
+.env
+
+# Local recordings / sensor logs / checkpoints
+*.tlog
+*.ulg
+*.bag
+*.log
+*.onnx
+*.pth
+*.ckpt
+*.mp4
+*.mkv
+*.webm
+# Locally downloaded labeled datasets
+/data/
+# Local platform/user files
+.DS_Store
+.pytest_cache/
+
+# Generated SegFormer still-image inspection output
+garment_check/
+
+# Additional generated inspection output and archives
+clothing_test_results/
+*_check/
+*.webp
+*.zip
+*.safetensors
+*.csv
